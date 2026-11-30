@@ -11,6 +11,7 @@
 - このアプリは、あなたの情報を自動で外部に送りません。
 - インターネットを使うのは、次のときだけです。
   - つながっているかの確認（Microsoft の確認用アドレスへの接続）
+  - 新しい版が出ているかの確認（起動したときに、GitHub に置いた版の番号表を読むだけです。何も送りません。Microsoft Store から入れた場合は、ストアが更新するので確認しません）
   - アプリのアップデートの確認と実行（Windows の winget を使い、各アプリの公式の配布元から取り寄せます。実行は製品版のみ）
   - ウイルスの見分け帳（Microsoft Defender の定義ファイル）の更新（製品版のみ）
   - あなたが「こまったことを知らせる」で送信ボタンを押したとき
@@ -31,6 +32,7 @@ This policy explains how Animal PC Clinic (Japanese name: どうぶつPCクリ�
 - The app never sends your information anywhere automatically.
 - It uses the internet only:
   - to check your connection (Microsoft's connectivity test address)
+  - to check whether a new version is out (at startup it only reads a version list hosted on GitHub and sends nothing; when installed from the Microsoft Store, the Store handles updates and this check is skipped)
   - to check for and install app updates (via Windows winget, from each app's official source; installing is in the full version only)
   - to update Microsoft Defender's virus definitions (full version only)
   - when you press Send in "Report a problem"
