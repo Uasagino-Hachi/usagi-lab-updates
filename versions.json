@@ -9,6 +9,7 @@
     "comeslime-onecomme-2":    { "version": "1.1.0" },
     "commentquest-onecomme":   { "version": "1.1.0" },
     "commentquest-onecomme-2": { "version": "1.1.0" },
-    "animal-pc-clinic":        { "version": "1.0.2" }
+    "animal-pc-clinic":        { "version": "1.0.2" },
+    "ai-face-vtuber":          { "version": "2.5.0" }
   }
 }
