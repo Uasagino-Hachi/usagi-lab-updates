@@ -12,6 +12,7 @@
     "animal-pc-clinic":        { "version": "1.0.2" },
     "ai-face-vtuber":          { "version": "2.6.1" },
     "ai-mosaic-tool":          { "version": "1.0.2" },
-    "kometomo":                { "version": "1.0.0" }
+    "kometomo":                { "version": "1.0.0" },
+    "kirinuki-video-maker":    { "version": "1.0.0" }
   }
 }
